@@ -163,16 +163,13 @@ a:active {
 
 .terminal-body {
   width: 100%;
-  height: 28em;
   background-color: var(--terminal-background-color);
   font-family: 'Ubuntu Mono', monospace;
 }
 
 .terminal-text {
-  padding-top: 1em;
-  width: 98%;
+  padding: 1em 0.5em 0.5em;
   color: var(--standard-terminal-promp-color);
-  margin-left: 0.5em;
 }
 
 .terminal-command {
@@ -188,6 +185,19 @@ a:active {
   margin-top: 0.7em;
   margin-bottom: 0.5em;
   margin-left: 0.7em;
+}
+
+.projects a {
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+.projects dd {
+  margin-left: 2ch;
+}
+
+.projects dd + dt {
+  margin-top: 1em;
 }
 
 .last-command::after {
@@ -225,18 +235,6 @@ a:active {
 }
 
 
-
-@media (max-width: 1300px) {
-
-  .terminal-header {
-    width: 100%;
-  }
-
-  .terminal-body {
-    width: 100%;
-    height: fit-content;
-  }
-}
 
 @media (max-width: 850px) {
 

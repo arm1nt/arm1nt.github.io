@@ -6,8 +6,8 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>armin.sh</title>
+    <link rel="icon" type="image/svg+xml" sizes="any" href="images/favicon.svg">
     <script type="text/javascript" src="/scripts.js"></script>
-    <link rel="shortcut icon" type="image" href="images/favicon.ico">
     <link rel="stylesheet" type="text/css" href="styles.css">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
@@ -61,39 +61,49 @@
                         </div>
                         <div class="terminal-command-output">
                             <span class="first-command-output">
-                                <span class="first-command-elements">Armin, BSc -&nbsp;</span>
-                                <span class="first-command-elements">Currently studying Computer Science at TU Wien</span>
+                                <span class="first-command-elements">Armin Nikbakht Tehrani</span>
                             </span>
+                            <span class="first-command-elements"><br />
+                                I’m a master’s student at TU Wien interested in kernel development, virtualization, and cryptography.</span>
                         </div>
 
-                        <div class="terminal-input-prompt">armin@pop-os:~$ <span class="terminal-command">ls -laR | grep
-                                -i <strong>experience</strong></span></div>
+                        <div class="terminal-input-prompt">armin@pop-os:~$ <span class="terminal-command">
+                            ls -l <strong>experience</strong></span></div>
                         <div class="terminal-command-output">
                             - Software Dev Engineer Intern at Amazon in Berlin
                         </div>
 
-                        <div class="terminal-input-prompt">armin@pop-os:~$ <span class="terminal-command">ls -laR | grep
-                                -i <strong>skills</strong></span></div>
+                        <div class="terminal-input-prompt">armin@pop-os:~$ <span class="terminal-command">
+                            ls -l <strong>skills</strong></span></div>
                         <div class="terminal-command-output">
 
-                            - Programming Languages <br />
-                            <span style="margin-left: 2em;">Java, C, JavaScript/TypeScript, Rust</span> <br /><br />
-
-                            - Frameworks <br />
-                            <span style="margin-left: 2em;">Angular, Spring Boot, Actix-Web</span><br /><br />
-
-                            - AWS Services <br />
-                            <span style="margin-left: 2em;">AWS Lambda, API Gateway, EC2, IAM, CloudWatch, AWS CDK</span><br /><br />
-
-                            - Misc <br />
-                            <span style="margin-left: 2em;">SQL, Docker, Git, HTML, CSS, JSP, Maven, Gradle, Make, XML, XSLT</span><br /><br />
+                            <div>- Programming Languages: C, Java, x86 Assembly, Rust</div>
+                            <div>- Tools: Git, GDB, QEMU, virtme-ng, Limine, Make, Docker, Maven, Codex CLI</div>
+                            <div>- Languages: German (native), English (fluent)</div>
 
                         </div>
-                        <div class="terminal-input-prompt">armin@pop-os:~$ <span class="terminal-command">find ./ -regex
-                                '\./<strong>interests</strong>.*'</span></div>
-                        <div class="terminal-command-output">
-                            Systems programming, Kernel programming, IT Security
-                        </div>
+                        <div class="terminal-input-prompt">armin@pop-os:~$ <span class="terminal-command">
+                            cat <strong>projects</strong></span></div>
+                        <dl class="terminal-command-output projects">
+                            <dt>- <strong><a href="https://github.com/arm1nt/HyveMind">HyveMind</a></strong></dt>
+                            <dd>
+                                I built a bare-metal x86-64 hypervisor with Intel VMX that runs multiple Linux guests
+                                concurrently across physical CPUs. I implemented vCPU scheduling, memory virtualization
+                                with EPT, interrupt handling, and PIC & PIT emulation.
+                            </dd>
+                            <dt>- <strong><a href="https://github.com/arm1nt/pamkit">Pamkit</a></strong></dt>
+                            <dd>
+                                I developed an academic proof-of-concept Linux kernel module that explores
+                                authentication bypass, credential capture, and denial-of-service techniques
+                                on systems using Linux Pluggable Authentication Modules (PAM).
+                            </dd>
+                            <dt>- <strong><a href="https://github.com/arm1nt/wsync">WSync</a></strong></dt>
+                            <dd>
+                                I wrote a Rust daemon for Linux and macOS that mirrors local directories to multiple
+                                remote systems in near real time. It watches for filesystem changes, syncs updates
+                                with rsync, and uses a watchdog to recover from process failures.
+                            </dd>
+                        </dl>
                         <div style="display: flex; flex-direction: column; align-content: center;">
                             <div class="terminal-input-prompt last-command">armin@pop-os:~$ </div>
                         </div>
